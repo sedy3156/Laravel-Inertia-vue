@@ -1,8 +1,15 @@
 # Test Technique - Laravel + Vue
 
+## Note concernant l'enregistrement vidéo / capture d'écran
+
+Une capture d'écran (ou enregistrement) du développement était prévue dans le cadre du test technique. Cependant, au cours de la réalisation, 
+j'ai involontairement effectué une manipulation qui a interrompu ou empêché l'enregistrement d'être sauvegardé.
+Le projet a néanmoins été entièrement réalisé par mes soins.
+Je reste à votre disposition pour toute explication du code ou échange technique complémentaire.
+
 ## Installation
 
-git clone https://github.com/ton-user/projet.git
+git clone https://github.com/sedy3156/Laravel-Inertia-vue.git
 cd projet
 
 composer install
